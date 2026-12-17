@@ -3,7 +3,11 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=3500&pause=1200&color=FFFFFF&center=true&vCenter=true&width=700&height=55&lines=RADITYA+BINTANG+WIJAYA" />
+<a href="https://github.com/pizzanathea">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&height=60&lines=RADITYA+BINTANG+WIJAYA" alt="RADITYA BINTANG WIJAYA" />
+</a>
+
+<br/>
 
 **FULL-STACK WEB & MOBILE DEVELOPER**
 

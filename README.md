@@ -1,8 +1,9 @@
- <div align="center">
+
+<div align="center">
 
 <br/>
 
-# RADITYA BINTANG WIJAYA
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=3500&pause=1200&color=FFFFFF&center=true&vCenter=true&width=700&height=55&lines=RADITYA+BINTANG+WIJAYA" />
 
 **FULL-STACK WEB & MOBILE DEVELOPER**
 
